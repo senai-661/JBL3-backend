@@ -4,3 +4,8 @@ Link para sprints
 Repositório backend
 - https://github.com/senai-661/JBL3-backend.git
 
+Repositório frontend
+- https://github.com/senai-661/JBL3-frontend.git
+
+Repositório Mobile
+- https://github.com/senai-661/JBL3-mobile.git
