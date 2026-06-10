@@ -3,6 +3,7 @@ import type { Request, Response } from "express";
 import ClienteController from "./controller/ClienteController.js";
 import PedidoController from "./controller/CompraController.js";
 import ProdutoController from "./controller/ProdutoController.js";
+import { Auth } from "./middleware/Auth.js";
 
 
 const router = Router();
@@ -27,5 +28,10 @@ router.get("/api/produtos", ProdutoController.todos);
 router.get("/api/produtos/:idProduto", ProdutoController.produto);
 router.post("/api/produtos",ProdutoController.novo);
 router.delete("/api/produtos/remover/:idProduto",ProdutoController.remover);
+
+router.post("/api/login", Auth.validacaoUsuario);
+
+// Alias route in case front-end calls /login without /api prefix
+router.post("/login", Auth.validacaoUsuario);
 
 export { router }; 
