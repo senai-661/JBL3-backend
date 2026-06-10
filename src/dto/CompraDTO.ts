@@ -1,9 +1,9 @@
-export interface PedidoDTO {
-    idPedido?: number,      
+export interface CompraDTO {
+    idCompra?: number,      
     idCliente: number,      
     idProduto: number,      
-    dataPedido: Date,      
-    valorPedido: number, 
+    dataCompra: Date,      
+    valorCompra: number, 
     nomeCliente?: string,  
     marcaProduto?: string,   
     situacao?: boolean     

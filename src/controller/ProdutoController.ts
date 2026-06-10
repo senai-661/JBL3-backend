@@ -1,6 +1,6 @@
 import type { Request, Response } from "express";
 import Produto from "../model/Produto.js";
-import type { ProdutoDTO } from "../interface/ProdutoDTO.js";
+import type { ProdutoDTO } from "../dto/ProdutoDTO.js";
 
 
 class ProdutoController extends Produto {

@@ -1,7 +1,7 @@
 import { Router } from "express"; 
 import type { Request, Response } from "express";
 import ClienteController from "./controller/ClienteController.js";
-import PedidoController from "./controller/PedidosController.js";
+import PedidoController from "./controller/CompraController.js";
 import ProdutoController from "./controller/ProdutoController.js";
 
 

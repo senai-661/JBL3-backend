@@ -1,4 +1,4 @@
-import type { ProdutoDTO } from "../interface/ProdutoDTO.js";
+import type { ProdutoDTO } from "../dto/ProdutoDTO.js";
 import { DatabaseModel } from "./DatabaseModel.js";
 const database = new DatabaseModel().pool;
 

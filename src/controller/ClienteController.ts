@@ -1,6 +1,6 @@
 import type { Request, Response } from "express";
 import Cliente from "../model/Cliente.js";
-import type { ClienteDTO } from "../interface/ClienteDTO.js";
+import type { ClienteDTO } from "../dto/ClienteDTO.js";
 
 class ClienteController extends Cliente {
 

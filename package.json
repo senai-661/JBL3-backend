@@ -18,12 +18,22 @@
     "@types/pg": "^8.16.0",
     "nodemon": "^3.1.11",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.2"
+    "typescript": "^5.9.3"
   },
   "dependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
     "cors": "^2.8.6",
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
     "pg": "^8.18.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laviniacampos-jpg/sprint-farmacia.git"
+  },
+  "bugs": {
+    "url": "https://github.com/laviniacampos-jpg/sprint-farmacia/issues"
+  },
+  "homepage": "https://github.com/laviniacampos-jpg/sprint-farmacia#readme"
 }
